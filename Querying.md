@@ -21,4 +21,8 @@ To select only particular fields in the resultset send a `GET` request with the 
 
 Also applies to the single resource e.g. `/users/mxzmpp68vyc1ekz193dgn38h?select=username,description`
 
+Use of this pattern **eliminates over-fetching** data and is particularly suited for mobile app backends.
+
+
+
 
