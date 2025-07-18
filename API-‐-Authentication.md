@@ -1,4 +1,4 @@
-Scapegoat uses token authentication, specifically JWT. A token would normally look like:
+Scapegoat uses token authentication, specifically JWT. A token would normally contain the following claims:
 ```
 {
   "sub": "cmh8nt4rdsu3b4jz7uykgh30",
@@ -13,7 +13,7 @@ Scapegoat uses token authentication, specifically JWT. A token would normally lo
 
 Tokens can have a default duration or an extended duration that can be set in the `.env` file.
 
-To begin, obtain a token by sending user credentials as a POST request to the /login endpoint.
+Obtain a token by sending user credentials as a POST request to the /login endpoint.
 
 ```
 {
@@ -21,3 +21,5 @@ To begin, obtain a token by sending user credentials as a POST request to the /l
   "password": "secret"
 }
 ```
+
+Thereafter for subsequent API requests, add an `Authorization` header with value `Bearer <token>` to the request.
