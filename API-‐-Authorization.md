@@ -7,13 +7,13 @@ Scapegoat implements Role-Based Access Control(RBAC) to restrict access to the A
 | Update   | PUT     |
 | Delete   | DELETE  |
 
-Roles and permissions are managed via the `/roles` and `/permissions` endpoints respectively. While a role can be any unique name, each permission specifies the name of the role, the name of the resource, the action and ownership and a comma-separated list of attributes (fields) of that that resource to be allowed or denied:
+Roles and permissions are managed via the `/roles` and `/permissions` endpoints respectively. While a role can be any unique name, each permission specifies the name of the role, the name of the resource, the action and ownership and a comma-separated list of attributes (fields) of that resource to be allowed or denied:
 
 | Role     | Resource | Action     | Attributes  |
 | -------- | -------- | ---------- | ----------- |
 | User     | profiles | update:own | *,!password |
 
-The above permission states that for the `User` role and the `proifles` resource (endpoint), the holder of this permission can only `update their own` profile (ownership or possession) and can `view all attributes except password`. We shall look at action and attributes in detail
+The above permission states that for the `User` role and the `proifles` resource (endpoint), the holder of this permission can `update their own` profile (ownership or possession) and can `view all attributes except password`. We shall look at action and attributes in detail
 
 ### Action and Ownership
 There are four possible actions for each resource `create`, `read`, `update` and `delete`.
