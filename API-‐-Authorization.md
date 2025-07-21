@@ -22,7 +22,7 @@ Every resource defined in Scapegoat adheres to the concept of ownership or posse
 1. If the resource has a field mapped to the `users` table (by any name) in a -to-one relationship i.e. not a list of users, then this user field is used to determine resource ownership.
 2. If the above is not defined then the `creator` field is used for determining resource ownership.
 
-`any` implies that the user has permission over any instance of the resource irrespective of who the owner is. `any` is usually granted to admin roles.
+`any` implies that the user has permission over any instance of the resource irrespective of ownership. `any` is usually granted to admin roles.
 
 ### Attributes
-Access to attributes of a resource are granted or denied using Glob notation. `*` means access to all fields. Instead of * you can also specify a list of specific attributes to return like firstName, lastName, dateOfBirth etc. Attributes are currently only used to filter out fields returned or removed in a resultset. To remove a field prepend it with `!` e.g. `!password` will remove the password field the resultset.
+Access to attributes of a resource are granted or denied using Glob notation. `*` means access to all fields. Instead of * you can also specify a list of specific attributes to return like firstName, lastName, dateOfBirth etc. Attributes are currently only used to filter out fields returned or removed in a resultset. To remove a field prepend it with `!` e.g. `!password` will remove the password field from the resultset.
