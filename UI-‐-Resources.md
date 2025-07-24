@@ -19,9 +19,10 @@ Fields defined in the model schema get generated into a form as follows:
 
 Any fields marked as required in the model schema will be validated on the server-side upon form submission. Errors, if any, will be displayed on the UI.
 
-If relationships are not owned i.e. the resource does not create new records but can only assign existing records, then we have the option to display inline in the form or in a separate tab. To display inline add the relation in the model schema above the `updated` field. This will render it in the main from. To display the relationship in a separate tab, add it below the `updated` field in the model schema. Note that you will have to run the CLI tool for changes to take effect.
+If relations are not owned i.e. the resource does not create new records but can only assign existing records, then we have the option to display inline in the form or in a separate tab. To display inline add the relation in the model schema above the `updated` field. This will render it in the main from. To display the relationship in a separate tab, add it below the `updated` field in the model schema. Note that you will have to run the CLI tool for changes to take effect.
 
 Similarly to hide a field or relation on the form, add it above `id` in the model schema.
 
-Non-owned many-to-many relationships like assigning multiple roles for a user will be displayed as a grid of checkboxes thus allowing for multiple simultaneous selections. Non-owned many-to-one relationships like a single role for a user is displayed as a single-select dropdown or a grid of radio buttons.
+Non-owned many-to-many relations like assigning multiple roles for a user will be displayed as a grid of checkboxes thus allowing for multiple simultaneous selections. Non-owned many-to-one relations like a single role for a user is displayed as a single-select dropdown or a grid of radio buttons.
 
+Owned relations will appear as a separate tab. Clicking the tab will result in navigation to the relation's route. Only data associated with the parent relation will be displayed on the page. Click on the `Back` button or the parent tab to navigate back to the parent.
